@@ -1,0 +1,5 @@
+Decisões do projeto.
+
+* A informação dos clientes é guardada numa memória compartilhada. Essa memória é estática portanto só poderá conter um numero finito de clientes. A decisão de usar memória compartilhada vem do fato de que estamos usando múltiplos processos para gerenciar novas conexões de clientes e para que esses clientes possam enviar mensagem para outros clientes a informação desses outros clientes devem estar acessíveis para o processo desse cliente.
+
+* A informação de um cliente é implementada como uma estrutura, onde o apelido, nome real do hospedeiro onde o cliente está conectado, nome de usuário do cliente no hospedeiro e servidor onde o cliente está conectado são guardados como cadeias de caracteres. Cada estrutura tem um socket para conexão com o cliente.
